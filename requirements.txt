@@ -1,0 +1,9 @@
+transformers
+langchain
+langchain-huggingface
+torch
+pandas
+sentencepiece
+protobuf
+accelerate
+tiktoken
